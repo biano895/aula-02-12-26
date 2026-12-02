@@ -1,0 +1,8 @@
+O script não está linkado com o html
+Falta de asynic (linha 1)
+Falta de await (linha 5 e 11)
+Titulo para tittle (linha 13)
+"if (resposta.ok) {"  ERA PRA SER  "if (!resposta.ok) {" Pois com a ! ele e negação (linha 7)
+No catch, ta faltando o (error) (linha 15)
+ID foi escrito em letra maiuscula (linha 2)
+                          
